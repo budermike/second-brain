@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiHome",
+      "LiPersonStanding",
+      "LiBookTemplate",
+      "LiArchive",
+      "LiPaperclip"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "00 - Inbox": "LiInbox",
+  "01 - Uni": "LiSchool2",
+  "02 - Projekte": "LiLightbulb",
+  "03 - Rollen": "LiUserStar",
+  "04 - Research": "LiMicroscope",
+  "05 - Knowledge": "LiBrainCircuit",
+  "06 - Journal": "LiNotebookPen",
+  "07 - Code": "LiComputer",
+  "08 - Assets": "LiPaperclip",
+  "09 - Archiv": "LiArchive",
+  "10 - Templates": "LiBookTemplate",
+  "11 - copilot": "LiPersonStanding",
+  "Home.md": "LiHome"
+}
